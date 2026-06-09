@@ -1,7 +1,6 @@
 # BioRetEcho: Biologically-Inspired Low-Light Enhancement with Retinal Echo and Ganglion Cell Feedback
 
 **Authors**: Jian Song, Yanxin Xu, Ziling Shao  
-**Venue**: IEEE Transactions on Computational Imaging, 2026  
 **Code Repository**: [https://github.com/bianduche/BioRetEcho](https://github.com/bianduche/BioRetEcho)
 
 ## Overview
@@ -97,19 +96,6 @@ dataset/
 └── normal/   ← ground truth normal-light images
 ```
 
-## Citation
-
-```bibtex
-@article{song2026bioretecho,
-  title   = {Biologically-Inspired Low-Light Enhancement with Retinal Echo and Ganglion Cell Feedback},
-  author  = {Jian Song and Yanxin Xu and Ziling Shao},
-  journal = {IEEE Transactions on Computational Imaging},
-  volume  = {XX},
-  number  = {X},
-  month   = {2026},
-  year    = {2026},
-}
-```
 
 ## License
 
